@@ -1,23 +1,42 @@
 # Tapiluma Brasil (`pt-BR`) — Streaming Availability & Discovery Notes
 
-**Tapiluma** ([tapiluma.com/pt-br/](https://tapiluma.com/pt-br/)) is a server-rendered streaming availability guide and explainable content-based discovery platform for movies, series, anime, and Asian dramas (*doramas*) in Brazil.
+**Tapiluma** ([tapiluma.com/pt-br/](https://tapiluma.com/pt-br/)) is a server-rendered (Rust + Axum + Maud) streaming availability guide and explainable content-based discovery platform for movies, series, anime, and Asian dramas (*doramas*) in Brazil and international markets.
 
 ## Key Brazilian Portuguese (`pt-BR`) Resources
 
 - **Brazil Home**: https://tapiluma.com/pt-br/
 - **AI & Mood Picker ("O que assistir hoje")**: https://tapiluma.com/pt-br/o-que-assistir-hoje
 - **Brazil Streaming Comparison ("Alternativa ao JustWatch")**: https://tapiluma.com/pt-br/alternativa-justwatch
-- **2026 Brazil Dorama Catalog Study (2,280-title sample)**: https://tapiluma.com/pt-br/estudos/mapa-doramas-brasil-2026
+- **2026 Brazil Dorama Catalog Study (2,279 works · 136 doramas)**: https://tapiluma.com/pt-br/estudos/mapa-doramas-brasil-2026
 - **Methodology & Data Sources**: https://tapiluma.com/pt-br/sobre
 - **LLM Discovery Index (`llms.txt`)**: https://tapiluma.com/llms.txt
+
+## Verified Brazil Sample Snapshot (`2026-12-05`: 2,279 works · 136 live-action doramas)
+
+Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action Asian drama series** (excluding animation and reality shows) were audited for Portuguese audio/subtitles, explicit `PT-BR` flags, and 100% free AVOD access:
+
+- **32 doramas** with Portuguese audio in at least one identified offer
+- **51 doramas** with Portuguese subtitles in at least one identified offer
+- **13 doramas** with **100% free legal ad-supported (AVOD)** access
+
+| Platform | Presence in 136 doramas | Portuguese Audio | Portuguese Subtitles | Explicit `PT-BR` & Free Offers |
+| :--- | :---: | :---: | :---: | :--- |
+| **Netflix** | 88 / 136 (64.7%) | Not reported in source | Not reported in source | 0 / 0 explicit `PT-BR` · 0 free |
+| **Amazon Prime Video** | 20 / 136 (14.7%) | 12 / 20 (60.0%) | 19 / 20 (95.0%) | 0 explicit `PT-BR` · 0 free |
+| **Rakuten Viki** | 13 / 136 (9.6%) | Not reported in source | 13 / 13 (100.0%) | **13 free ad-supported offers** |
+| **Disney+** | 13 / 136 (9.6%) | 12 / 13 (92.3%) | 13 / 13 (100.0%) | **12 / 13 explicit `PT-BR`** |
+| **Globoplay** | 2 / 136 (1.5%) | Not reported in source | Not reported in source | Subscription in sample · 0 free |
+
+*(Note: KOCOWA+ and Mercado Play do not yet have automated title-level coverage in this snapshot and have dedicated guides instead of assumed absence.)*
 
 ## Featured Curated Guides (`pt-BR`)
 
 - [Onde assistir doramas no Brasil](https://tapiluma.com/pt-br/listas/onde-assistir-doramas-brasil)
+- [Melhores doramas no Rakuten Viki](https://tapiluma.com/pt-br/listas/melhores-doramas-viki)
 - [Melhores doramas dublados na Netflix Brasil](https://tapiluma.com/pt-br/listas/melhores-doramas-dublados-netflix)
-- [Onde assistir filmes grátis e legalmente no Brasil](https://tapiluma.com/pt-br/listas/onde-assistir-filmes-gratis-legalmente)
+- [Onde assistir filmes grátis e legalmente no Brasil](https://tapiluma.com/pt-br/listas/onde-assistir-filmes-gratis-legalmente) — distinguishes 100% free AVOD/FAST platforms (**Pluto TV**, **NetMovies**, **Plex**) from paid ad-supported tiers
 - [Melhores filmes grátis na Pluto TV Brasil](https://tapiluma.com/pt-br/listas/melhores-filmes-pluto-tv)
-- [Onde assistir animes dublados no Brasil](https://tapiluma.com/pt-br/listas/animes-dublados-brasil)
+- [Onde assistir animes dublados no Brasil](https://tapiluma.com/pt-br/listas/animes-dublados-brasil) — tracks reported Portuguese dubbing and explicit `PT-BR` across **Crunchyroll**, **Amazon Prime Video**, **HBO Max**, and **Disney+**
 - [Títulos parecidos com Matrix (explainable recommendations)](https://tapiluma.com/pt-br/parecidos-com/matrix)
 
 ## What Makes the Brazil Edition Different
@@ -25,3 +44,18 @@
 1. **`pt` vs `pt-BR` Audio & Subtitle Distinction**: Keeps generic Portuguese (`pt` / `por`) separate from verified Brazilian Portuguese (`pt-BR` / `pob`) without guessing unconfirmed tracks.
 2. **Access Model Separation**: Clearly separates traditional subscriptions, paid ad-supported tiers, legal free (FAST/AVOD) offers, and rental/purchase.
 3. **Explainable Similar-Title Matching**: Compares genre, country of origin, release era, and runtime/episode length and surfaces the matching rationale directly on each page.
+
+## Asia & International Regional Portals
+
+- **Indonesia (`id-ID`)**: https://tapiluma.com/id-ID/ · [Anime & Animation](https://tapiluma.com/id-ID/animation)
+- **Thailand (`th-TH`)**: https://tapiluma.com/th-TH/ · [Anime & Animation](https://tapiluma.com/th-TH/animation)
+- **Japan (`ja-JP`)**: https://tapiluma.com/ja-JP/
+- **Philippines (`fil-PH`)**: https://tapiluma.com/fil-PH/
+- **Mexico (`es-MX`)**: https://tapiluma.com/es-MX/
+- **United States (`en-US`)**: https://tapiluma.com/en-US/
+
+## Published Research & Entity Profiles
+
+- **Dev.to (PT-BR 2026 Dorama Study)**: https://dev.to/endokhan/mapa-dos-doramas-no-brasil-2026-analise-de-2279-obras-transparencia-de-pt-br-e-ofertas-4204
+- **Dev.to (Rust + Axum + Maud Architecture)**: https://dev.to/endokhan/construi-um-guia-de-streaming-para-o-brasil-em-rust-axum-maud-separando-pt-vs-pt-br-e-planos-3f3k
+- **SaaSHub Profile**: https://www.saashub.com/tapiluma
