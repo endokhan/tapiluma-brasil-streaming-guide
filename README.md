@@ -1,12 +1,12 @@
-# Tapiluma Brasil (`pt-BR`) & Multi-Market Streaming Guide (`es-MX` · `en-US`)
+# Tapiluma Brasil (`pt-BR`) & LATAM · SEA Streaming Guide (`es-MX` · `ar` · `co` · `id` · `th`)
 
-**Tapiluma** ([tapiluma.com/pt-br/](https://tapiluma.com/pt-br/)) is a server-rendered (Rust + Axum + Maud) streaming availability guide and explainable content-based discovery platform for movies, series, anime, and Asian dramas (*doramas*) across Brazil, Mexico, the United States, and Asia/Europe (excluding KR).
+**Tapiluma** ([tapiluma.com/pt-br/](https://tapiluma.com/pt-br/)) is a server-rendered (Rust + Axum + Maud) streaming availability guide and explainable content-based discovery platform for movies, series, anime, and Asian dramas (*doramas*) across Latin America, Southeast Asia, Portugal, Singapore, and CIS markets (excluding KR).
 
-## Multi-Market Catalogs (`pt-BR` · `es-MX` · `en-US`)
+## Safe High-Growth Catalogs (`pt-BR` · `es-MX` · `id-ID` · `th-TH`)
 
 - **Brazil (`pt-BR`)**: https://tapiluma.com/pt-br/ · [O que assistir hoje](https://tapiluma.com/pt-br/o-que-assistir-hoje) · [Alternativa ao JustWatch](https://tapiluma.com/pt-br/alternativa-justwatch)
-- **Mexico (`es-MX`)**: https://tapiluma.com/es-MX/catalogo · [Servicios OTT en México](https://tapiluma.com/es-MX/ott-services)
-- **United States (`en-US`)**: https://tapiluma.com/en-US/catalog
+- **Mexico & LatAm (`es-MX`)**: https://tapiluma.com/es-MX/catalogo · [Servicios OTT en México](https://tapiluma.com/es-MX/ott-services) · [Argentina](https://tapiluma.com/markets/es-ar) · [Colombia](https://tapiluma.com/markets/es-co) · [Chile](https://tapiluma.com/markets/es-cl)
+- **Southeast Asia**: [Indonesia (`id-ID`)](https://tapiluma.com/id-ID/) · [Thailand (`th-TH`)](https://tapiluma.com/th-TH/) · [Philippines (`fil-PH`)](https://tapiluma.com/fil-PH/) · [Singapore (`en-SG`)](https://tapiluma.com/markets/en-sg)
 - **2026 Brazil Dorama Catalog Study (2,279 works · 136 doramas)**: https://tapiluma.com/pt-br/estudos/mapa-doramas-brasil-2026
 - **Methodology & Data Sources**: https://tapiluma.com/pt-br/sobre
 - **LLM Discovery Index (`llms.txt`)**: https://tapiluma.com/llms.txt
@@ -49,13 +49,34 @@ Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action As
 
 - **Indonesia (`id-ID`)**: https://tapiluma.com/id-ID/ · [Anime & Animation](https://tapiluma.com/id-ID/animation)
 - **Thailand (`th-TH`)**: https://tapiluma.com/th-TH/ · [Anime & Animation](https://tapiluma.com/th-TH/animation)
-- **Japan (`ja-JP`)**: https://tapiluma.com/ja-JP/
-- **Philippines (`fil-PH`)**: https://tapiluma.com/fil-PH/
+- **Philippines (`fil-PH` / `en-PH`)**: https://tapiluma.com/fil-PH/ · https://tapiluma.com/en-PH/
+- **Portugal (`pt-PT`) & CIS (`ru-RU`)**: https://tapiluma.com/markets/pt-pt · https://tapiluma.com/markets/ru-ru
+
+## Global Top-100 Platform Rankings (Growth Markets)
+
+- **Brazil (`pt-BR`)**: [Brazil Charts](https://tapiluma.com/markets/pt-br/rankings) · [Netflix BR Top 100](https://tapiluma.com/markets/pt-br/rankings/netflix) · [Globoplay Top 100](https://tapiluma.com/markets/pt-br/rankings/globoplay) · [Prime Video BR Top 100](https://tapiluma.com/markets/pt-br/rankings/prime-video)
+- **Mexico (`es-MX`)**: [Mexico Charts](https://tapiluma.com/markets/es-mx/rankings) · [Netflix MX Top 100](https://tapiluma.com/markets/es-mx/rankings/netflix) · [ViX Top 100](https://tapiluma.com/markets/es-mx/rankings/vix) · [Prime Video MX Top 100](https://tapiluma.com/markets/es-mx/rankings/prime-video)
+- **LATAM (`AR` · `CO` · `CL` · `PE`)**: [Argentina](https://tapiluma.com/markets/es-ar/rankings) · [Colombia](https://tapiluma.com/markets/es-co/rankings) · [Chile](https://tapiluma.com/markets/es-cl/rankings) · [Perú](https://tapiluma.com/markets/es-pe/rankings)
+- **Indonesia (`id-ID`)**: [Indonesia Charts](https://tapiluma.com/markets/id-id/rankings) · [Netflix ID Top 100](https://tapiluma.com/markets/id-id/rankings/netflix) · [Vidio Top 100](https://tapiluma.com/markets/id-id/rankings/vidio)
+- **Thailand (`th-TH`)**: [Thailand Charts](https://tapiluma.com/markets/th-th/rankings) · [Netflix TH Top 100](https://tapiluma.com/markets/th-th/rankings/netflix) · [Viu TH Top 100](https://tapiluma.com/markets/th-th/rankings/viu)
+- **Singapore (`en-SG`) & Portugal (`pt-PT`) & Russia (`ru-RU`)**: [Singapore](https://tapiluma.com/markets/en-sg/rankings) · [Portugal](https://tapiluma.com/markets/pt-pt/rankings) · [Russia](https://tapiluma.com/markets/ru-ru/rankings)
+
+## Localized Film Magazines
+
+- [Tapiluma Magazine Brasil (`pt-BR`)](https://tapiluma.com/markets/pt-br/magazine)
+- [Tapiluma Magazine México (`es-MX`)](https://tapiluma.com/markets/es-mx/magazine)
+- [Tapiluma Magazine Argentina / Colombia / Chile](https://tapiluma.com/markets/es-ar/magazine)
+- [Tapiluma Magazine Indonesia (`id-ID`)](https://tapiluma.com/markets/id-id/magazine)
+- [Tapiluma Magazine Thailand (`th-TH`)](https://tapiluma.com/markets/th-th/magazine)
+- [Tapiluma Magazine Philippines (`fil-PH`)](https://tapiluma.com/markets/fil-ph/magazine)
 
 ## Published Research & Entity Profiles
 
 - **Product Hunt**: https://www.producthunt.com/products/tapiluma
 - **SaaSHub Profile**: https://www.saashub.com/tapiluma
+- **Dev.to (EN Top-100 Charts & Pure Rust SSR Matchers)**: https://dev.to/endokhan/building-multi-country-top-100-streaming-charts-and-explainable-matchers-in-pure-rust-ssr-en-us-5g8k
+- **Dev.to (PT-BR Top 100 por Plataforma & Revista Tapiluma)**: https://dev.to/endokhan/top-100-por-plataforma-no-brasil-netflix-globoplay-prime-video-max-revista-tapiluma-como-le1
+- **Medium (ES-MX Top 100 por Plataforma en México & Revista Tapiluma)**: https://medium.com/@endokhan/top-100-por-plataforma-en-m%C3%A9xico-netflix-vix-prime-video-max-revista-tapiluma-en-html-27361be874ef
 - **Dev.to (Multi-Market US/MX/BR Architecture & Data Guide)**: https://dev.to/endokhan/building-a-multi-market-streaming-guide-us-mx-br-in-rust-axum-separating-ad-tiers-audio-39jf
 - **Dev.to (PT-BR 2026 Dorama Study)**: https://dev.to/endokhan/mapa-dos-doramas-no-brasil-2026-analise-de-2279-obras-transparencia-de-pt-br-e-ofertas-4204
 - **Dev.to (Rust + Axum + Maud Architecture)**: https://dev.to/endokhan/construi-um-guia-de-streaming-para-o-brasil-em-rust-axum-maud-separando-pt-vs-pt-br-e-planos-3f3k
