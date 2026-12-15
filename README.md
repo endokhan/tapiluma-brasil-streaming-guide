@@ -60,6 +60,10 @@ Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action As
 - **Indonesia (`id-ID`)**: [Indonesia Charts](https://tapiluma.com/markets/id-id/rankings) · [Netflix ID Top 100](https://tapiluma.com/markets/id-id/rankings/netflix) · [Vidio Top 100](https://tapiluma.com/markets/id-id/rankings/vidio)
 - **Thailand (`th-TH`)**: [Thailand Charts](https://tapiluma.com/markets/th-th/rankings) · [Netflix TH Top 100](https://tapiluma.com/markets/th-th/rankings/netflix) · [Viu TH Top 100](https://tapiluma.com/markets/th-th/rankings/viu)
 - **Singapore (`en-SG`) & Portugal (`pt-PT`) & Russia (`ru-RU`)**: [Singapore](https://tapiluma.com/markets/en-sg/rankings) · [Portugal](https://tapiluma.com/markets/pt-pt/rankings) · [Russia](https://tapiluma.com/markets/ru-ru/rankings)
+- **Türkiye (`tr-TR`)**: [Türkiye Charts](https://tapiluma.com/markets/tr-tr/rankings) · [Exxen Top 100](https://tapiluma.com/markets/tr-tr/rankings/exxen) · [Netflix TR Top 100](https://tapiluma.com/markets/tr-tr/rankings/netflix)
+- **Poland (`pl-PL`) & Romania (`ro-RO`)**: [Poland Charts](https://tapiluma.com/markets/pl-pl/rankings) · [Canal+ Top 100](https://tapiluma.com/markets/pl-pl/rankings/canal-plus) · [Romania Charts](https://tapiluma.com/markets/ro-ro/rankings) · [Max RO Top 100](https://tapiluma.com/markets/ro-ro/rankings/max)
+- **India (`en-IN`)**: [India Charts](https://tapiluma.com/markets/en-in/rankings) · [JioHotstar Top 100](https://tapiluma.com/markets/en-in/rankings/jiohotstar) · [Netflix IN Top 100](https://tapiluma.com/markets/en-in/rankings/netflix)
+- **Arab / MENA (`ar-SA` · `ar-AE` · `ar-EG`, RTL)**: [Saudi Shahid Top 100](https://tapiluma.com/markets/ar-sa/rankings/shahid) · [UAE OSN+ Top 100](https://tapiluma.com/markets/ar-ae/rankings/osn-plus) · [Egypt Shahid Top 100](https://tapiluma.com/markets/ar-eg/rankings/shahid)
 
 ## Localized Film Magazines
 
@@ -69,9 +73,16 @@ Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action As
 - [Tapiluma Magazine Indonesia (`id-ID`)](https://tapiluma.com/markets/id-id/magazine)
 - [Tapiluma Magazine Thailand (`th-TH`)](https://tapiluma.com/markets/th-th/magazine)
 - [Tapiluma Magazine Philippines (`fil-PH`)](https://tapiluma.com/markets/fil-ph/magazine)
+- [Tapiluma Magazine Türkiye (`tr-TR`)](https://tapiluma.com/markets/tr-tr/magazine)
+- [Tapiluma Magazine Polska (`pl-PL`)](https://tapiluma.com/markets/pl-pl/magazine)
+- [Tapiluma Magazine România (`ro-RO`)](https://tapiluma.com/markets/ro-ro/magazine)
+- [Tapiluma Magazine India (`en-IN`)](https://tapiluma.com/markets/en-in/magazine)
+- [Tapiluma Magazine Saudi Arabia (`ar-SA`)](https://tapiluma.com/markets/ar-sa/magazine)
+- [Tapiluma Magazine UAE (`ar-AE`) & Egypt (`ar-EG`)](https://tapiluma.com/markets/ar-ae/magazine)
 
 ## Published Research & Entity Profiles
 
+- **Dev.to (26 Markets & RTL Arabic Rust SSR Charts)**: https://dev.to/endokhan/scaling-pure-rust-ssr-streaming-charts-to-26-markets-including-rtl-arabic-shahid-jiohotstar-4bi4
 - **Product Hunt**: https://www.producthunt.com/products/tapiluma
 - **SaaSHub Profile**: https://www.saashub.com/tapiluma
 - **Dev.to (EN Top-100 Charts & Pure Rust SSR Matchers)**: https://dev.to/endokhan/building-multi-country-top-100-streaming-charts-and-explainable-matchers-in-pure-rust-ssr-en-us-5g8k
