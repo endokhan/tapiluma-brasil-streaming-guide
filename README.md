@@ -82,6 +82,8 @@ Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action As
 
 ## Published Research & Entity Profiles
 
+- **Dev.to (ES-MX/LATAM Completed Classics & K-Dramas Guide)**: https://dev.to/endokhan/donde-ver-clasicos-completos-k-dramas-y-series-parecidas-en-mexico-y-latinoamerica-guia-4iah
+- **Dev.to (ID-ID Completed K-Drama & Classic Anime Guide)**: https://dev.to/endokhan/panduan-nonton-k-drama-tamat-dan-animasi-klasik-di-indonesia-cek-ketersediaan-netflix-viu-vidio-5bok
 - **Dev.to (26 Markets & RTL Arabic Rust SSR Charts)**: https://dev.to/endokhan/scaling-pure-rust-ssr-streaming-charts-to-26-markets-including-rtl-arabic-shahid-jiohotstar-4bi4
 - **Product Hunt**: https://www.producthunt.com/products/tapiluma
 - **SaaSHub Profile**: https://www.saashub.com/tapiluma
