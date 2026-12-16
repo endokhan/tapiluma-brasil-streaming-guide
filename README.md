@@ -92,3 +92,18 @@ Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action As
 - **Dev.to (PT-BR 2026 Dorama Study)**: https://dev.to/endokhan/mapa-dos-doramas-no-brasil-2026-analise-de-2279-obras-transparencia-de-pt-br-e-ofertas-4204
 - **Dev.to (Rust + Axum + Maud Architecture)**: https://dev.to/endokhan/construi-um-guia-de-streaming-para-o-brasil-em-rust-axum-maud-separando-pt-vs-pt-br-e-planos-3f3k
 - **Medium (PT-BR Legal Free Streaming vs Paid Ad-Tiers)**: https://medium.com/@endokhan/streaming-gr%C3%A1tis-e-legal-no-brasil-2026-como-separar-planos-com-an%C3%BAncios-de-plataformas-9797c741e70e
+
+## Week 1 Regional Streaming Directories (LATAM & Indonesia Verified)
+
+| Region / Market | Primary Portal | Market Guide Hub | Specialized Local Indexes |
+|---|---|---|---|
+| **Brazil (`pt-BR`)** | [Tapiluma Brasil](https://tapiluma.com/pt-br/) | [Brazil Streaming Guide](https://tapiluma.com/markets/pt-br) | [JustWatch Alternative (BR)](https://tapiluma.com/pt-br/alternativa-justwatch) · [K-Dramas Guide (BR)](https://tapiluma.com/pt-br/listas/onde-assistir-doramas-brasil) · [Dubbed Anime Guide (BR)](https://tapiluma.com/pt-br/listas/animes-dublados-brasil) |
+| **Mexico (`es-MX`)** | [Catálogo México](https://tapiluma.com/es-MX/catalogo) | [Mexico Guide](https://tapiluma.com/markets/es-mx) | [Mexico Rankings](https://tapiluma.com/markets/es-mx/rankings) · [Mexico K-Content](https://tapiluma.com/markets/es-mx/k-content) · [Mexico Magazine](https://tapiluma.com/markets/es-mx/magazine) |
+| **LATAM Neighbors** | — | [Colombia](https://tapiluma.com/markets/es-co) · [Argentina](https://tapiluma.com/markets/es-ar) | [Chile](https://tapiluma.com/markets/es-cl) · [Peru](https://tapiluma.com/markets/es-pe) |
+| **Indonesia (`id-ID`)** | [Tapiluma Indonesia](https://tapiluma.com/id-ID/) | [Indonesia Guide](https://tapiluma.com/markets/id-id) | [Animation](https://tapiluma.com/id-ID/animation) · [Rankings](https://tapiluma.com/markets/id-id/rankings) · [K-Content](https://tapiluma.com/markets/id-id/k-content) |
+| **Thailand (`th-TH`)** | [Tapiluma Thailand](https://tapiluma.com/th-TH/) | [Thailand Guide](https://tapiluma.com/markets/th-th) | [Animation (`th-TH`)](https://tapiluma.com/th-TH/animation) |
+| **Philippines (`fil-PH`)** | — | [Philippines Guide](https://tapiluma.com/markets/fil-ph) | Localized Filipino streaming catalog & metadata |
+| **Turkey (`tr-TR`)** | — | [Turkey Guide](https://tapiluma.com/markets/tr-tr) | Local Turkish OTT availability & metadata |
+| **Saudi Arabia / MENA (`ar-SA`)** | — | [Arabic MENA Guide (`ar-SA`)](https://tapiluma.com/markets/ar-sa) | RTL Arabic interface & regional provider coverage |
+
+- **ES-MX Featured Complete Titles**: [Dexter (MX)](https://tapiluma.com/es-MX/catalogo/series/dexter) · [Los Juegos del Hambre: En llamas (MX)](https://tapiluma.com/es-MX/catalogo/peliculas/los-juegos-del-hambre-en-llamas) · [Similares a La casa de los dibujos (MX)](https://tapiluma.com/es-MX/catalogo/similares/la-casa-de-los-dibujos)
