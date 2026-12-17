@@ -82,6 +82,7 @@ Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action As
 
 ## Published Research & Entity Profiles
 
+- **Dev.to (AR-SA / MENA RTL Streaming, Shahid VIP & OSN+ Guide)**: https://dev.to/endokhan/yn-tshhd-lflm-lklsyky-wlmslslt-lkwry-lmktml-fy-lswdy-wlmrt-wmsr-dlyl-shahid-4ko0
 - **Dev.to (TH-TH Thailand Streaming, K-Drama & Classic Anime Guide)**: https://dev.to/endokhan/duuhnang-chiiriisekaahlii-aelaniemakhlaassikainaithyaidthiiaihn-rwmtaaraangandab-netflix-aela-viu-apedt-2026-4po1
 - **Dev.to (TR-TR Türkiye Completed Series, Exxen & K-Content Guide)**: https://dev.to/endokhan/turkiyede-tamamlanmis-diziler-kore-yapimlari-ve-klasik-filmler-nerede-izlenir-netflix-exxen-pk
 - **Dev.to (ES-MX/LATAM Completed Classics & K-Dramas Guide)**: https://dev.to/endokhan/donde-ver-clasicos-completos-k-dramas-y-series-parecidas-en-mexico-y-latinoamerica-guia-4iah
@@ -108,6 +109,6 @@ Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action As
 | **Thailand (`th-TH`)** | [Tapiluma Thailand](https://tapiluma.com/th-TH/) | [Thailand Guide](https://tapiluma.com/markets/th-th) | [Animation (`th-TH`)](https://tapiluma.com/th-TH/animation) |
 | **Philippines (`fil-PH`)** | — | [Philippines Guide](https://tapiluma.com/markets/fil-ph) | Localized Filipino streaming catalog & metadata |
 | **Turkey (`tr-TR`)** | — | [Turkey Guide](https://tapiluma.com/markets/tr-tr) | Local Turkish OTT availability & metadata |
-| **Saudi Arabia / MENA (`ar-SA`)** | — | [Arabic MENA Guide (`ar-SA`)](https://tapiluma.com/markets/ar-sa) | RTL Arabic interface & regional provider coverage |
+| **Saudi Arabia / MENA (`ar-SA` · `ar-AE` · `ar-EG`)** | [Tapiluma العربية (`ar-SA`)](https://tapiluma.com/ar-SA/) | [Saudi Guide](https://tapiluma.com/markets/ar-sa) · [UAE](https://tapiluma.com/markets/ar-ae) · [Egypt](https://tapiluma.com/markets/ar-eg) | [Shahid VIP Top 100 (`ar-SA`)](https://tapiluma.com/markets/ar-sa/rankings/shahid) · [OSN+ UAE Top 100](https://tapiluma.com/markets/ar-ae/rankings/osn-plus) · [K-Content (`ar-SA`)](https://tapiluma.com/markets/ar-sa/k-content) · [Magazine (`ar-SA`)](https://tapiluma.com/markets/ar-sa/magazine) |
 
 - **ES-MX Featured Complete Titles**: [Dexter (MX)](https://tapiluma.com/es-MX/catalogo/series/dexter) · [Los Juegos del Hambre: En llamas (MX)](https://tapiluma.com/es-MX/catalogo/peliculas/los-juegos-del-hambre-en-llamas) · [Similares a La casa de los dibujos (MX)](https://tapiluma.com/es-MX/catalogo/similares/la-casa-de-los-dibujos)
