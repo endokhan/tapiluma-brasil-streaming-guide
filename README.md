@@ -47,8 +47,8 @@ Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action As
 
 ## Asia & International Regional Portals
 
-- **Indonesia (`id-ID`)**: https://tapiluma.com/id-ID/ · [Anime & Animation](https://tapiluma.com/id-ID/animation)
-- **Thailand (`th-TH`)**: https://tapiluma.com/th-TH/ · [Anime & Animation](https://tapiluma.com/th-TH/animation)
+- **Indonesia (`id-ID`)**: https://tapiluma.com/id-ID/ · [Catalog (`id-ID`)](https://tapiluma.com/id-ID/katalog) · [Anime & Animation](https://tapiluma.com/id-ID/animation)
+- **Thailand (`th-TH`)**: https://tapiluma.com/th-TH/ · [Catalog (`th-TH`)](https://tapiluma.com/th-TH/catalog) · [Anime & Animation](https://tapiluma.com/th-TH/animation)
 - **Philippines (`fil-PH` / `en-PH`)**: https://tapiluma.com/fil-PH/ · https://tapiluma.com/en-PH/
 - **Portugal (`pt-PT`) & CIS (`ru-RU`)**: https://tapiluma.com/markets/pt-pt · https://tapiluma.com/markets/ru-ru
 
@@ -82,6 +82,8 @@ Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action As
 
 ## Published Research & Entity Profiles
 
+- **Dev.to (TH-TH Thailand Streaming, K-Drama & Classic Anime Guide)**: https://dev.to/endokhan/duuhnang-chiiriisekaahlii-aelaniemakhlaassikainaithyaidthiiaihn-rwmtaaraangandab-netflix-aela-viu-apedt-2026-4po1
+- **Dev.to (TR-TR Türkiye Completed Series, Exxen & K-Content Guide)**: https://dev.to/endokhan/turkiyede-tamamlanmis-diziler-kore-yapimlari-ve-klasik-filmler-nerede-izlenir-netflix-exxen-pk
 - **Dev.to (ES-MX/LATAM Completed Classics & K-Dramas Guide)**: https://dev.to/endokhan/donde-ver-clasicos-completos-k-dramas-y-series-parecidas-en-mexico-y-latinoamerica-guia-4iah
 - **Dev.to (ID-ID Completed K-Drama & Classic Anime Guide)**: https://dev.to/endokhan/panduan-nonton-k-drama-tamat-dan-animasi-klasik-di-indonesia-cek-ketersediaan-netflix-viu-vidio-5bok
 - **Dev.to (26 Markets & RTL Arabic Rust SSR Charts)**: https://dev.to/endokhan/scaling-pure-rust-ssr-streaming-charts-to-26-markets-including-rtl-arabic-shahid-jiohotstar-4bi4
