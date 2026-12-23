@@ -82,6 +82,8 @@ Inside the Dec 5, 2026 Brazilian sample of **2,279 works**, **136 live-action As
 
 ## Published Research & Entity Profiles
 
+- **Gizmodo Brasil / UOL Press (ID-ID Indonesia Legal Streaming, Film & Anime Guide 2026)**: https://gizbr.uol.com.br/rekomendasi-film-anime-streaming-legal-indonesia-2026/
+- **Gizmodo Brasil / UOL Press (TH-TH Thailand Legal Streaming, Series & Anime Guide 2026)**: https://gizbr.uol.com.br/du-nang-series-anime-streaming-thailand-2026/
 - **Dev.to (PT-BR Brazil Top 100 Deep-Dive — Globoplay, Looke, Max, Netflix, Prime Video & Disney+)**: https://dev.to/endokhan/ranking-top-100-no-brasil-dezembro-2026-globoplay-looke-max-netflix-prime-video-e-disney-3fdp
 - **Dev.to (ES-MX Mexico Top 100 Deep-Dive — Nuestro Cine MX, Max, Netflix, Disney+ & Paramount+)**: https://dev.to/endokhan/ranking-top-100-en-mexico-diciembre-2026-nuestro-cine-mx-max-netflix-prime-video-disney-y-2o0g
 - **Dev.to (TR-TR Turkey Top 100 Deep-Dive — Exxen, MUBI, Max, Netflix, Disney+ & Prime Video)**: https://dev.to/endokhan/turkiye-top-100-dijital-platform-rehberi-aralik-2026-exxen-mubi-max-netflix-disney-ve-prime-5gkc
